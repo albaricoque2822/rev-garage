@@ -1,0 +1,7 @@
+REV Garage — v0.1
+
+Publicación: descomprime el ZIP y sube index.html, manifest.webmanifest, sw.js y ambos iconos a la raíz de tu alojamiento web estático HTTPS (por ejemplo, tu repositorio de GitHub Pages). Abre la URL en Safari y usa Compartir > Añadir a pantalla de inicio. En Chrome, usa Instalar aplicación si aparece. El modo sin conexión se habilita tras la primera carga completa.
+
+La aplicación usa Web Audio y necesita una pulsación en Arrancar motor. Los sonidos son síntesis original, no grabaciones. No se requieren cuentas, claves, compras ni servicios de audio. Los ajustes se guardan en el navegador.
+
+Teclado: W/arriba gas, S/abajo freno, E subir, Q bajar, N punto muerto, espacio arranque/parada. Pantalla táctil: mantener pulsados los pedales; se pueden usar dos dedos.
