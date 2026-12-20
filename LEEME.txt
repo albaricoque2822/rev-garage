@@ -1,18 +1,1 @@
-REV Garage v0.3 — Sound & Shift
-
-Actualización: sustituye index.html y sw.js en la raíz del repositorio. Los demás archivos se incluyen para una instalación completa. No subas el ZIP sin descomprimir.
-
-Motor: grabaciones originales remotas de Wikimedia; análisis de periodicidad y estabilidad, hasta 10 capas, conservación estéreo si la fuente lo permite, ajuste de fase y fundidos de bucle, normalización por RMS, reproducción y mezcla según RPM. La precisión de las RPM y el timbre dependen de la grabación. Se requiere internet para cargarla; si falla, importa un archivo propio. Las fuentes y sus licencias son las mismas que v0.2; algunas están pendientes de revisión en Wikimedia.
-
-Supra: presión de turbo simulada, ruido de admisión, pulsos de flutter al soltar GAS o subir marcha con presión. El flutter generado es una aproximación sintética; puedes sustituirlo por una grabación propia corta de 0,08 a 8 segundos usando Importar flutter real. Las importaciones son para la sesión actual. Puedes activar/desactivar el flutter en Ajustes.
-
-Controles: mantén GAS con un dedo y pulsa + o − con otro; la transmisión se activa al tocar, no al soltar. El corte de potencia no cancela el acelerador. Teclado W/E/Q/S/N.
-
-Pruebas: Chromium con entrada táctil emulada de dos dedos y archivo WAV de prueba generado (no incluido ni usado en la app): detección de 9 capas, N a 1 y 1 a 2 con GAS pulsado, disparo del flutter, liberación del pedal y apagado. No se han descargado ni escuchado las grabaciones originales, ni probado en iOS físico.
-
-Fuentes y créditos:
-lfa: Altair78 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lexus_LFA_revving_1LR-GUE_%282009%29.ogg
-svj: FiExhaust | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_with_Fi_Exhaust_-_engine_and_exhaust_sound_%28YouTube_NCbywZoYDKE%29.opus
-amg: Luxury Cars Videos | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C63_with_iPE_exhaust_-_engine_and_exhaust_sound_%28YouTube_Y94HruXpYRY%29.opus
-supra: Fabio Rojas Pichardo | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Toyota_Supra_%28A80%29_-_engine_and_exhaust_sound_%28YouTube_YlRjnMnHRO4%29.opus
-gt3: Supercars67 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_-_engine_and_exhaust_sound_%28YouTube_1t2wz1iLHJ4%29.opus
+REV Garage v0.4 Alpha 1 — prototipo acústico. Limita la deformación tonal, aumenta la densidad de capas, exige tres regímenes estables y elimina flutter y ruido turbo sintéticos. No incluye nuevas grabaciones ni validación auditiva. El flutter requiere importar un archivo real. No publicar como versión final.
