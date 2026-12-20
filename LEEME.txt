@@ -1,7 +1,8 @@
-REV Garage — v0.1
+REV Garage v0.2 – Real Audio (experimental)
+Sustituye index.html y sw.js en GitHub. No se incluyen los audios: se cargan desde Wikimedia Commons. Requiere internet y CORS. Si falla, importa un archivo propio mediante el botón. Las RPM se estiman y el audio se recorta y modifica en tiempo real; no hay sintetizador de respaldo. Las grabaciones no se han podido escuchar ni probar en iOS. Algunas fichas de Wikimedia están pendientes de revisión de licencia.
 
-Publicación: descomprime el ZIP y sube index.html, manifest.webmanifest, sw.js y ambos iconos a la raíz de tu alojamiento web estático HTTPS (por ejemplo, tu repositorio de GitHub Pages). Abre la URL en Safari y usa Compartir > Añadir a pantalla de inicio. En Chrome, usa Instalar aplicación si aparece. El modo sin conexión se habilita tras la primera carga completa.
-
-La aplicación usa Web Audio y necesita una pulsación en Arrancar motor. Los sonidos son síntesis original, no grabaciones. No se requieren cuentas, claves, compras ni servicios de audio. Los ajustes se guardan en el navegador.
-
-Teclado: W/arriba gas, S/abajo freno, E subir, Q bajar, N punto muerto, espacio arranque/parada. Pantalla táctil: mantener pulsados los pedales; se pueden usar dos dedos.
+lfa: Altair78 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Lexus_LFA_revving_1LR-GUE_%282009%29.ogg
+svj: FiExhaust | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_with_Fi_Exhaust_-_engine_and_exhaust_sound_%28YouTube_NCbywZoYDKE%29.opus
+amg: Luxury Cars Videos | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C63_with_iPE_exhaust_-_engine_and_exhaust_sound_%28YouTube_Y94HruXpYRY%29.opus
+supra: Fabio Rojas Pichardo | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Toyota_Supra_%28A80%29_-_engine_and_exhaust_sound_%28YouTube_YlRjnMnHRO4%29.opus
+gt3: Supercars67 | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_-_engine_and_exhaust_sound_%28YouTube_1t2wz1iLHJ4%29.opus
